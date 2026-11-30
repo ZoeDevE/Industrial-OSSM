@@ -11,7 +11,7 @@ The goals for this machine are:
 
 To reach the force goal the 60AIM40 is chosen it provides 3Nm torque. This is further increased with a 3:1 reducer. Which is used to drive mod 1 rack and pinion drive with a 32 teeth pinion gear.
 
-![machine](images/machine.png)
+![machine](Images/machine.png)
 
 **This project is a work in progress, the parts list is not complete and will most likely change**
 
