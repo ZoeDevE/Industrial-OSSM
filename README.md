@@ -48,6 +48,8 @@ The hardware currently runs a customised version of the Rust firmware. [See my f
 |Cover profile 4545|1M|https://www.aluxprofile.com/cover-profile-non-skid-45-profiles/a4243|
 |Corner|4|https://www.aluxprofile.com/corner-bracket-4590/a4182?filter=98\&m=4294|
 |36V 12.5A PSU|1|https://www.digikey.com/en/products/detail/mornsun-america-llc/LM450-20B36/21264342|
+|Vac-u-lock adapter|1|https://eu.f-machine.com/index.php/vac-u-lock-barb-detail|
+|M8 to M6 20x20mm thread adapter|1|https://www.amazon.nl/dp/B0DS518CPN?ref_=ppx_hzod_title_dt_b_fed_asin_title_0_2&th=1|
 
 ## 3D printer parts
 
@@ -66,17 +68,16 @@ The hardware currently runs a customised version of the Rust firmware. [See my f
 * Lithium grease
 * Grease gun
 * Zip ties
+* Thread locker
 * [Remote](https://github.com/ortlof/OSSM-M5-Remote) / [Firmware](https://github.com/lowbaud/OSSM-M5-Remote-Redux)
 
 ## Open issues
 
 1. Micro adjustments of the motor at stand still causing noise
-2. Mounting solution with suction cups
-3. Vac-u-lock adapter to large
-4. Complete parts list
-5. Cleanup electronic BOM
-
-
+2. Complete parts list
+3. Cleanup electronic BOM
+4. Homing routine sometimes does not finish
+5. Bottom hinge plates are 3d printed
 
 ## AI usage
 Large portions of the mechanical design and modeling has been done with claude. With the help of this the design can be shared with other people.
