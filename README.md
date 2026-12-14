@@ -73,11 +73,9 @@ The hardware currently runs a customised version of the Rust firmware. [See my f
 
 ## Open issues
 
-1. Micro adjustments of the motor at stand still causing noise
-2. Complete parts list
-3. Cleanup electronic BOM
-4. Homing routine sometimes does not finish
-5. Bottom hinge plates are 3d printed
+1. Complete parts list
+2. Cleanup electronic BOM
+3. Bottom hinge plates are 3d printed
 
 ## AI usage
 Large portions of the mechanical design and modeling has been done with claude. With the help of this the design can be shared with other people.
