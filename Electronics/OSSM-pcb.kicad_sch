@@ -5242,6 +5242,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "54.9K/10K divider when not 5V variant (LMR16006YQ)"
+		(exclude_from_sim no)
+		(at 92.964 56.134 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fedefa19-1b12-485a-9e61-cecee4cec2dd")
+	)
 	(junction
 		(at 151.13 243.205)
 		(diameter 0)
@@ -5337,12 +5347,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bd503da-82f9-4e43-9b52-a0c4add4ea45")
-	)
-	(junction
-		(at 47.625 70.485)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e69942c-7d92-4fcf-8472-3d5c9fd3f76b")
 	)
 	(junction
 		(at 182.88 46.355)
@@ -6934,16 +6938,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 70.485) (xy 47.625 70.485)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a036a7b7-90ff-42fa-9e79-0da88d91ad80")
-	)
-	(wire
-		(pts
 			(xy 329.565 172.085) (xy 329.565 176.53)
 		)
 		(stroke
@@ -8184,7 +8178,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "09612d09-4669-4167-9a29-4ea40ca7de0a")
 		(property "Reference" "J4"
@@ -9507,7 +9501,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "40212e2a-271d-49d5-ad7b-0f49eeaa2d62")
 		(property "Reference" "R104"
@@ -10130,7 +10124,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7494671"
+		(property "LCSC" "C2903803"
 			(at 38.1 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10830,7 +10824,7 @@
 				)
 			)
 		)
-		(property "Value" "LMR16006YQ"
+		(property "Value" "LMR16006YQ5"
 			(at 63.5 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11537,7 +11531,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "54.9k"
+		(property "Value" "0"
 			(at 104.775 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11581,7 +11575,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23077"
+		(property "LCSC" "C21189"
 			(at 102.87 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -12674,7 +12668,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cdc1d78d-c997-4a5c-ad05-ec4e9c0c07f8")
 		(property "Reference" "J3"
@@ -13345,7 +13339,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "dca58a9f-0194-4613-a711-85cfd3a207af")
 		(property "Reference" "R110"
@@ -13483,6 +13477,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 353.06 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160354"
 			(at 353.06 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13679,7 +13684,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7aa9962-319b-49d3-9f8d-73d5148ca5e1")
 		(property "Reference" "J6"

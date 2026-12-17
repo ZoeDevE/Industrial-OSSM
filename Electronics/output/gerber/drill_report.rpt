@@ -1,5 +1,5 @@
 Drill report for OSSM-pcb.kicad_pcb
-Created on 2026-11-09T16:47:21+0100
+Created on 2026-12-17T19:13:51
 
 Copper Layer Stackup:
     =============================================================
@@ -10,18 +10,18 @@ Copper Layer Stackup:
 Drill file 'OSSM-pcb-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (146 holes)
+    T1  0.300mm  0.0118"  (148 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
-    T3  0.950mm  0.0374"  (10 holes)
-    T4  1.300mm  0.0512"  (4 holes)
+    T3  0.950mm  0.0374"  (10 holes))
+    T4  1.300mm  0.0512"  (4 holes))
 
-    Total plated holes count 164
+    Total plated holes count 166
 
 
 Drill file 'OSSM-pcb-NPTH.drl' contains
     unplated through holes:
     =============================================================
-    T1  0.650mm  0.0256"  (2 holes)
-    T2  3.200mm  0.1260"  (2 holes)
+    T1  0.650mm  0.0256"  (2 holes))
+    T2  3.200mm  0.1260"  (2 holes))
 
     Total unplated holes count 4

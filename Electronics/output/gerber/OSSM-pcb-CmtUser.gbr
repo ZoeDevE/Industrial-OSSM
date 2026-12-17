@@ -1,19 +1,19 @@
-G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.8+1*
-G04 #@! TF.CreationDate,2026-11-09T16:47:21+01:00*
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.7*
+G04 #@! TF.CreationDate,2026-12-17T19:13:51+01:00*
 G04 #@! TF.ProjectId,OSSM-pcb,4f53534d-2d70-4636-922e-6b696361645f,rev?*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Other,Comment*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.8+1) date 2026-11-09 16:47:21*
+G04 Created by KiCad (PCBNEW 10.0.7) date 2026-12-17 19:13:51*
 %MOMM*%
 %LPD*%
 G01*
 G04 APERTURE LIST*
 %ADD10C,0.150000*%
 G04 APERTURE END LIST*
-D10*
 G04 #@! TO.C,H101*
+D10*
 X88200000Y-85000000D02*
 G75*
 G02*
