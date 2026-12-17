@@ -1,0 +1,5 @@
+# tkinter is also needed for the GUI. It comes with Python on Windows;
+# on Debian/Ubuntu install it with: sudo apt install python3-tk
+pyserial>=3.5
+numpy>=1.20
+matplotlib>=3.5    # optional: only used to save PNG plots next to the CSV files
